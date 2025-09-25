@@ -1,0 +1,41 @@
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+    }
+    .sidebar {
+      height: 100vh;
+      background: #fff;
+      border-right: 1px solid #eee;
+      padding-top: 20px;
+    }
+    .sidebar .nav-link {
+      color: #333;
+      font-weight: 500;
+      margin: 5px 0;
+    }
+    .sidebar .nav-link.active {
+      background: #f9b233;
+      color: #fff !important;
+      border-radius: 8px;
+    }
+    .topbar {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      padding: 10px 20px;
+    }
+    .dashboard-cards .card {
+      border-radius: 15px;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .dashboard-cards .card i {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .chart-container {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
