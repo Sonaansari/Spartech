@@ -7,6 +7,9 @@ use App\Http\Controllers\Api\CategoryApiController;
 use App\Http\Controllers\Api\ProductApiController;
 use App\Http\Controllers\Api\CartWishlistController;
 use App\Http\Controllers\Api\OrderController;
+use App\Http\Controllers\Api\QuoteController;
+
+
 
 // ------------------------
 // Auth Routes (Public)
@@ -57,6 +60,7 @@ Route::middleware('auth:api')->group(function () {
     Route::post('/payment-confirmation', [OrderController::class, 'paymentConfirmation']);
     Route::get('/order/{id}/status', [OrderController::class, 'orderStatus']);
     Route::get('/order/{id}', [OrderController::class, 'show']);
+    Route::post('/quotes', [QuoteController::class, 'store']);
 
     
 });

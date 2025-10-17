@@ -117,7 +117,7 @@
                         <li><a href="#">New Order</a></li>
                         <li><a href="#">Trader Order</a></li>
                         <li><a href="#">Customer Order</a></li>
-                        <li><a href="#">Request Quate</a></li>
+                        <li><a href="{{ route('admin.quotes.index') }}">Request Quate</a></li>
 
                     </ul>
                 </li>

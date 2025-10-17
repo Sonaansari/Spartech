@@ -11,6 +11,7 @@ use App\Http\Controllers\Admin\CustomerController;
 use App\Http\Controllers\Admin\BankAccountController;
 use App\Http\Controllers\Admin\UpiAccountController;
 use App\Http\Controllers\Admin\NewArrivalController;
+use App\Http\Controllers\Admin\QuoteController as AdminQuoteController;
 
 //  Add this route first
 Route::get('/login', function () {
@@ -85,5 +86,9 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::post('upi-accounts/{upiAccount}/toggle', [UpiAccountController::class, 'toggleStatus'])->name('upi-accounts.toggle');
     
     Route::resource('new-arrivals', NewArrivalController::class);
+
+    Route::get('/quotes', [AdminQuoteController::class, 'index'])->name('quotes.index');
+    Route::get('/quotes/{id}', [AdminQuoteController::class, 'show'])->name('quotes.show');
+
     
 });
